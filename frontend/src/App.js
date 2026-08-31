@@ -2,6 +2,7 @@ import { useState } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import API from "./services/api";
+import { ThemeProvider } from "./context/ThemeContext";
 import "./App.css";
 
 import Navbar from "./components/Navbar";
@@ -104,109 +105,111 @@ function FloatingAIWidget() {
 
 function App() {
     return (
-        <BrowserRouter>
-            <div className="app-shell">
+        <ThemeProvider>
+            <BrowserRouter>
+                <div className="app-shell">
 
-                {/* ================= NAVBAR ================= */}
-                <Navbar />
+                    {/* ================= NAVBAR ================= */}
+                    <Navbar />
 
-                <Routes>
+                    <Routes>
 
-                {/* ================= HOME ================= */}
-                <Route
-                    path="/"
-                    element={<Home />}
-                />
+                    {/* ================= HOME ================= */}
+                    <Route
+                        path="/"
+                        element={<Home />}
+                    />
 
-                {/* ================= AUTH ================= */}
-                <Route
-                    path="/login"
-                    element={<Login />}
-                />
+                    {/* ================= AUTH ================= */}
+                    <Route
+                        path="/login"
+                        element={<Login />}
+                    />
 
-                <Route
-                    path="/register"
-                    element={<Register />}
-                />
+                    <Route
+                        path="/register"
+                        element={<Register />}
+                    />
 
-                {/* ================= STUDENT ================= */}
-                <Route
-                    path="/dashboard"
-                    element={<StudentDashboard />}
-                />
+                    {/* ================= STUDENT ================= */}
+                    <Route
+                        path="/dashboard"
+                        element={<StudentDashboard />}
+                    />
 
-                {/* ================= COURSES ================= */}
-                <Route
-                    path="/courses"
-                    element={<Courses />}
-                />
+                    {/* ================= COURSES ================= */}
+                    <Route
+                        path="/courses"
+                        element={<Courses />}
+                    />
 
-                {/* ================= COURSE DETAILS ================= */}
-                <Route
-                    path="/course/:id"
-                    element={<CourseDetails />}
-                />
+                    {/* ================= COURSE DETAILS ================= */}
+                    <Route
+                        path="/course/:id"
+                        element={<CourseDetails />}
+                    />
 
-                {/* ================= COURSE LEARNING ================= */}
-                <Route
-                    path="/course/:id/learn"
-                    element={<CourseLearning />}
-                />
+                    {/* ================= COURSE LEARNING ================= */}
+                    <Route
+                        path="/course/:id/learn"
+                        element={<CourseLearning />}
+                    />
 
-                {/* ================= ADMIN DASHBOARD ================= */}
-                <Route
-                    path="/admin"
-                    element={<AdminDashboard />}
-                />
+                    {/* ================= ADMIN DASHBOARD ================= */}
+                    <Route
+                        path="/admin"
+                        element={<AdminDashboard />}
+                    />
 
-                <Route
-                    path="/admin/dashboard"
-                    element={<AdminDashboard />}
-                />
+                    <Route
+                        path="/admin/dashboard"
+                        element={<AdminDashboard />}
+                    />
 
-                {/* ================= ADD COURSE ================= */}
-                <Route
-                    path="/admin/add-course"
-                    element={<AddCourse />}
-                />
+                    {/* ================= ADD COURSE ================= */}
+                    <Route
+                        path="/admin/add-course"
+                        element={<AddCourse />}
+                    />
 
-                {/* ================= MANAGE COURSE CONTENT ================= */}
-                <Route
-                    path="/admin/course/:id/content"
-                    element={<ManageCourseContent />}
-                />
+                    {/* ================= MANAGE COURSE CONTENT ================= */}
+                    <Route
+                        path="/admin/course/:id/content"
+                        element={<ManageCourseContent />}
+                    />
 
-                {/* ================= 404 ================= */}
-                <Route
-                    path="*"
-                    element={
-                        <div className="simple-404">
-                            <div className="emoji">🤖</div>
-                            <h1 className="display-4 fw-bold mb-3">
-                                404
-                            </h1>
+                    {/* ================= 404 ================= */}
+                    <Route
+                        path="*"
+                        element={
+                            <div className="simple-404">
+                                <div className="emoji">🤖</div>
+                                <h1 className="display-4 fw-bold mb-3">
+                                    404
+                                </h1>
 
-                            <h3 className="mb-3">
-                                Page Not Found
-                            </h3>
+                                <h3 className="mb-3">
+                                    Page Not Found
+                                </h3>
 
-                            <p className="text-muted mb-4">
-                                The page you are looking for does not exist.
-                            </p>
+                                <p className="text-muted mb-4">
+                                    The page you are looking for does not exist.
+                                </p>
 
-                            <a href="/" className="btn btn-primary px-4">
-                                ← Go Home
-                            </a>
-                        </div>
-                    }
-                />
+                                <a href="/" className="btn btn-primary px-4">
+                                    ← Go Home
+                                </a>
+                            </div>
+                        }
+                    />
 
-                </Routes>
+                    </Routes>
 
-                <FloatingAIWidget />
+                    <FloatingAIWidget />
 
-            </div>
-        </BrowserRouter>
+                </div>
+            </BrowserRouter>
+        </ThemeProvider>
     );
 }
 

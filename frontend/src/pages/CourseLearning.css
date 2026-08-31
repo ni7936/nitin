@@ -1138,3 +1138,110 @@
         padding: 25px;
     }
 }
+
+/* ================= COURSE LEARNING DARK THEME ================= */
+[data-theme="dark"] .learning-page {
+    background: #090d16 !important;
+    color: #f1f5f9 !important;
+}
+
+[data-theme="dark"] .lesson-sidebar {
+    background: #131d31 !important;
+    border-color: rgba(255, 255, 255, 0.08) !important;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.4) !important;
+}
+
+[data-theme="dark"] .sidebar-header {
+    border-bottom-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+[data-theme="dark"] .sidebar-header h3 {
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .module-title {
+    background: #1e293b !important;
+    border-color: rgba(255, 255, 255, 0.1) !important;
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .module-title:hover {
+    background: #273549 !important;
+    border-color: #3b82f6 !important;
+}
+
+[data-theme="dark"] .module-title.module-active {
+    background: #1e3a8a !important;
+    border-color: #3b82f6 !important;
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .lesson {
+    background: rgba(30, 41, 59, 0.6) !important;
+    color: #cbd5e1 !important;
+    border-color: transparent !important;
+}
+
+[data-theme="dark"] .lesson:hover {
+    background: rgba(51, 65, 85, 0.8) !important;
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .lesson.active {
+    background: #1e3a8a !important;
+    border-color: #60a5fa !important;
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .lesson strong {
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .lesson small {
+    color: #94a3b8 !important;
+}
+
+[data-theme="dark"] .lesson-content,
+[data-theme="dark"] .notes-container,
+[data-theme="dark"] .quiz-container,
+[data-theme="dark"] .video-container {
+    background: #131d31 !important;
+    border-color: rgba(255, 255, 255, 0.08) !important;
+    color: #f1f5f9 !important;
+}
+
+[data-theme="dark"] .lesson-info h2 {
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .lesson-info p {
+    color: #94a3b8 !important;
+}
+
+[data-theme="dark"] .notes-content {
+    background: #1e293b !important;
+    color: #e2e8f0 !important;
+    border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+[data-theme="dark"] .quiz-option {
+    background: #1e293b !important;
+    border-color: rgba(255, 255, 255, 0.1) !important;
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .quiz-option:hover {
+    background: #334155 !important;
+    border-color: #3b82f6 !important;
+}
+
+[data-theme="dark"] .ai-tutor-card {
+    background: linear-gradient(135deg, #1e1b4b 0%, #1e293b 100%) !important;
+    border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+[data-theme="dark"] .ai-tutor-response {
+    background: rgba(30, 41, 59, 0.8) !important;
+    border-color: rgba(255, 255, 255, 0.1) !important;
+    color: #e2e8f0 !important;
+}

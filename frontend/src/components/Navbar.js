@@ -1,4 +1,5 @@
 import { Link, useNavigate } from "react-router-dom";
+import ThemeToggle from "./ThemeToggle";
 
 function Navbar() {
 
@@ -184,6 +185,11 @@ function Navbar() {
                             </li>
 
                         )}
+
+                        {/* ================= THEME TOGGLE ================= */}
+                        <li className="nav-item ms-lg-2">
+                            <ThemeToggle />
+                        </li>
 
                     </ul>
 

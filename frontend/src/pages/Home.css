@@ -1181,3 +1181,211 @@
         align-items: flex-start;
     }
 }
+
+/* ================= HOME DARK THEME ================= */
+[data-theme="dark"] .home-page {
+    background: #090d16 !important;
+    color: #f1f5f9 !important;
+}
+
+[data-theme="dark"] .hero-section {
+    background:
+        radial-gradient(circle at 82% 18%, rgba(59, 130, 246, 0.15), transparent 28%),
+        radial-gradient(circle at 12% 82%, rgba(14, 165, 233, 0.12), transparent 30%),
+        linear-gradient(135deg, #090d16 0%, #0f172a 45%, #0d1527 100%) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+[data-theme="dark"] .hero-title {
+    color: #ffffff !important;
+    text-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+[data-theme="dark"] .hero-text {
+    color: #94a3b8 !important;
+}
+
+[data-theme="dark"] .hero-btn-secondary {
+    background: rgba(30, 41, 59, 0.8) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    color: #f1f5f9 !important;
+}
+
+[data-theme="dark"] .hero-btn-secondary:hover {
+    background: rgba(51, 65, 85, 0.9) !important;
+    color: #60a5fa !important;
+}
+
+[data-theme="dark"] .trust-pill {
+    background: rgba(30, 41, 59, 0.7) !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    color: #cbd5e1 !important;
+}
+
+[data-theme="dark"] .stat-box {
+    background: #131d31 !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+[data-theme="dark"] .stat-box strong {
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .stat-box span {
+    color: #94a3b8 !important;
+}
+
+[data-theme="dark"] .learning-card {
+    background: linear-gradient(180deg, #131d31 0%, #0f172a 100%) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    box-shadow: 0 32px 66px rgba(0, 0, 0, 0.4) !important;
+}
+
+[data-theme="dark"] .learning-card h3 {
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .learning-card p {
+    color: #94a3b8 !important;
+}
+
+[data-theme="dark"] .hero-panel-item {
+    background: #1e293b !important;
+    border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+[data-theme="dark"] .hero-panel-item span {
+    color: #94a3b8 !important;
+}
+
+[data-theme="dark"] .hero-panel-item strong {
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .ai-chat-bot {
+    background: #1e293b !important;
+    border-color: rgba(255, 255, 255, 0.1) !important;
+    color: #f1f5f9 !important;
+}
+
+[data-theme="dark"] .ai-inline-input {
+    background: #1e293b !important;
+    border-color: rgba(255, 255, 255, 0.15) !important;
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .floating-icon {
+    background: #1e293b !important;
+    border-color: rgba(255, 255, 255, 0.12) !important;
+    box-shadow: 0 16px 28px rgba(0, 0, 0, 0.4) !important;
+}
+
+[data-theme="dark"] .category-chips span {
+    background: #131d31 !important;
+    border-color: rgba(255, 255, 255, 0.1) !important;
+    color: #e2e8f0 !important;
+}
+
+[data-theme="dark"] .category-chips span:hover {
+    background: #1e293b !important;
+    color: #60a5fa !important;
+    border-color: #3b82f6 !important;
+}
+
+[data-theme="dark"] .metric-card {
+    background: linear-gradient(180deg, #131d31 0%, #0f172a 100%) !important;
+    border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+[data-theme="dark"] .metric-card strong {
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .metric-card span {
+    color: #94a3b8 !important;
+}
+
+[data-theme="dark"] .features-section {
+    background: #090d16 !important;
+}
+
+[data-theme="dark"] .section-heading h2 {
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .section-heading p {
+    color: #94a3b8 !important;
+}
+
+[data-theme="dark"] .feature-card {
+    background: linear-gradient(180deg, #131d31 0%, #0f172a 100%) !important;
+    border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+[data-theme="dark"] .feature-icon {
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.25), rgba(14, 165, 233, 0.2)) !important;
+}
+
+[data-theme="dark"] .feature-card h4 {
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .feature-card p {
+    color: #94a3b8 !important;
+}
+
+[data-theme="dark"] .mini-course-card {
+    background: #131d31 !important;
+    border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+[data-theme="dark"] .mini-course-body h4 {
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .mini-course-footer strong {
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .steps-section {
+    background: #090d16 !important;
+}
+
+[data-theme="dark"] .step-card {
+    background: #131d31 !important;
+    border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+[data-theme="dark"] .step-number {
+    background: rgba(37, 99, 235, 0.2) !important;
+    color: #60a5fa !important;
+}
+
+[data-theme="dark"] .step-card h4 {
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .step-card p {
+    color: #94a3b8 !important;
+}
+
+[data-theme="dark"] .testimonial-section {
+    background: #090d16 !important;
+}
+
+[data-theme="dark"] .testimonial-card {
+    background: #131d31 !important;
+    border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+[data-theme="dark"] .testimonial-card p {
+    color: #cbd5e1 !important;
+}
+
+[data-theme="dark"] .student-name {
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .courses-preview {
+    background: #090d16 !important;
+}
